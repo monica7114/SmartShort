@@ -1,0 +1,64 @@
+.url-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ddd;
+    background-color: #fefefe;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #303f9f;
+}
+
+button:disabled {
+    background-color: #9fa8da;
+    cursor: not-allowed;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.custom-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 10px auto; /* center horizontally */
+    width: 80%; /* same width as input */
+    justify-content: flex-start; /* align to left inside the 80% container */
+}
+
+
+.custom-toggle input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+.custom-toggle label {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1.2;
+}
